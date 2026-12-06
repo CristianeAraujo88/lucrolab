@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LucroLab — Descubra o custo, o preço certo e se o seu negócio é viável</title>
+  <meta name="description" content="Programa gratuito para Windows que calcula custo do produto, preço de venda, ponto de equilíbrio e viabilidade do negócio. Feito para estudantes e pequenos empreendedores.">
+  <meta property="og:title" content="LucroLab — custos, preços e viabilidade, passo a passo">
+  <meta property="og:description" content="Programa gratuito para Windows. Descubra quanto custa o seu produto, por quanto vender e se o seu negócio é viável.">
+  <meta property="og:image" content="img/dashboard.png">
+  <meta property="og:type" content="website">
+  <meta name="author" content="Cristiane Ferreira de Souza Araújo">
+  <link rel="icon" href="img/lucrolab.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============================================================
+     PARA TROCAR O LINK DE DOWNLOAD: altere os 4 links com
+     class="js-download" (ou só o arquivo em downloads/).
+     ============================================================ -->
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#inicio" aria-label="LucroLab — início">
+      <img src="img/lucrolab.png" alt="" width="34" height="34">
+      <span>LucroLab</span>
+    </a>
+    <nav class="nav" aria-label="Seções">
+      <a href="#recursos">O que faz</a>
+      <a href="#telas">Telas</a>
+      <a href="#instalar">Como instalar</a>
+      <a href="#duvidas">Dúvidas</a>
+    </nav>
+    <a class="btn btn-small js-download" href="downloads/LucroLab_Setup_1.1.0.exe" download>Baixar grátis</a>
+  </div>
+</header>
+
+<main id="inicio">
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <p class="pill">Gratuito · Windows 10 e 11 · Em português</p>
+        <h1>Descubra quanto custa o seu produto, <span class="hl">por quanto vender</span> e se o seu negócio é viável.</h1>
+        <p class="lead">O LucroLab guia você passo a passo — com explicações simples em cada tela — e calcula sozinho o preço ideal, o lucro, o ponto de equilíbrio e a viabilidade do negócio. Não precisa saber finanças.</p>
+        <div class="cta">
+          <a class="btn btn-big js-download" href="downloads/LucroLab_Setup_1.1.0.exe" download>
+            <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><path fill="currentColor" d="M12 3a1 1 0 0 1 1 1v9.59l3.3-3.3a1 1 0 1 1 1.4 1.42l-5 5a1 1 0 0 1-1.4 0l-5-5a1 1 0 1 1 1.4-1.42l3.3 3.3V4a1 1 0 0 1 1-1Zm-8 15a1 1 0 0 1 1 1v1h14v-1a1 1 0 1 1 2 0v2a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-2a1 1 0 0 1 1-1Z"/></svg>
+            Baixar o LucroLab grátis
+          </a>
+          <span class="cta-meta">Versão 1.1 · 30 MB · <a href="#instalar">como instalar</a></span>
+        </div>
+        <ul class="checks">
+          <li>Sem cadastro e sem propaganda</li>
+          <li>Funciona sem internet</li>
+          <li>Seus dados ficam só no seu computador</li>
+        </ul>
+        <a class="inpi-seal" href="#registro">
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5l-8-3Zm-1.2 13.6-3.5-3.5 1.4-1.4 2.1 2.1 4.9-4.9 1.4 1.4-6.3 6.3Z"/></svg>
+          Programa registrado no INPI · Processo nº BR512026002783-7
+        </a>
+      </div>
+      <figure class="hero-shot">
+        <img src="img/dashboard.png" width="1440" height="860" alt="Tela Dashboard do LucroLab mostrando 'Projeto viável', investimento, receita, VPL, TIR e gráfico por ano">
+        <figcaption>Exemplo com dados fictícios: “Doceria da Ana”.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===== PARA QUEM ===== -->
+  <section class="section who">
+    <div class="wrap">
+      <h2>Feito para quem está começando</h2>
+      <div class="grid3">
+        <article class="card">
+          <div class="emoji" aria-hidden="true">🧁</div>
+          <h3>Pequenos empreendedores</h3>
+          <p>Doceria, salão, artesanato, marmita, loja online, MEI… Descubra se o preço que você cobra realmente dá lucro.</p>
+        </article>
+        <article class="card">
+          <div class="emoji" aria-hidden="true">🎓</div>
+          <h3>Estudantes</h3>
+          <p>Monte o plano de viabilidade do trabalho de Empreendedorismo, Administração ou Técnico com relatório em PDF pronto.</p>
+        </article>
+        <article class="card">
+          <div class="emoji" aria-hidden="true">👩‍🏫</div>
+          <h3>Professores</h3>
+          <p>Uma ferramenta gratuita para ensinar custos, formação de preço, fluxo de caixa, VPL, TIR e payback na prática.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== COMO FUNCIONA ===== -->
+  <section class="section steps-section">
+    <div class="wrap">
+      <h2>Como funciona</h2>
+      <ol class="steps">
+        <li>
+          <span class="step-n">1</span>
+          <h3>Crie um projeto</h3>
+          <p>Dê um nome ao seu estudo e informe os dados básicos do negócio.</p>
+        </li>
+        <li>
+          <span class="step-n">2</span>
+          <h3>Preencha as 6 etapas</h3>
+          <p>Produtos, ficha técnica, custos fixos, investimentos e vendas. Cada tela diz o que preencher, com exemplo.</p>
+        </li>
+        <li>
+          <span class="step-n">3</span>
+          <h3>Veja os resultados</h3>
+          <p>Preço sugerido, lucro, ponto de equilíbrio, payback, VPL, TIR e a resposta: o negócio é viável?</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===== RECURSOS ===== -->
+  <section class="section" id="recursos">
+    <div class="wrap">
+      <h2>O que o LucroLab calcula para você</h2>
+      <div class="grid3 features">
+        <article class="feature"><span aria-hidden="true">🧾</span><h3>Custo de cada produto</h3><p>Ficha técnica com insumos, embalagem, mão de obra e entrega. Tem até calculadora para quem compra em kg e usa em gramas.</p></article>
+        <article class="feature"><span aria-hidden="true">🏷️</span><h3>Preço mínimo e preço sugerido</h3><p>Mostra o menor preço sem prejuízo e o preço com a margem que você deseja, já com impostos e taxas de cartão ou aplicativo.</p></article>
+        <article class="feature"><span aria-hidden="true">⚖️</span><h3>Ponto de equilíbrio</h3><p>Quantas unidades e quanto em reais você precisa vender por ano para pagar todas as contas.</p></article>
+        <article class="feature"><span aria-hidden="true">💵</span><h3>Fluxo de caixa e resultado</h3><p>Receita, impostos, custos e lucro de 1 a 10 anos, com depreciação dos equipamentos.</p></article>
+        <article class="feature"><span aria-hidden="true">📊</span><h3>Indicadores de viabilidade</h3><p>Payback (simples e descontado), VPL, TIR, ROI, lucratividade e margem de segurança — com explicação de cada um.</p></article>
+        <article class="feature"><span aria-hidden="true">🔀</span><h3>Três cenários</h3><p>Compare vendas Conservador, Realista e Otimista lado a lado e veja o risco do negócio.</p></article>
+        <article class="feature"><span aria-hidden="true">⚠️</span><h3>Alertas de pendências</h3><p>O programa avisa o que está faltando ou parece errado antes de você confiar no resultado.</p></article>
+        <article class="feature"><span aria-hidden="true">📄</span><h3>Relatório em PDF</h3><p>Relatório completo com tabelas e conclusão, pronto para imprimir ou entregar ao professor, sócio ou banco.</p></article>
+        <article class="feature"><span aria-hidden="true">💾</span><h3>Backup automático</h3><p>Uma cópia de segurança é feita a cada abertura. Você também pode salvar o backup em pendrive ou na nuvem.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TELAS ===== -->
+  <section class="section gallery-section" id="telas">
+    <div class="wrap">
+      <h2>Conheça as telas</h2>
+      <p class="section-lead">Clique em uma imagem para ampliar. Todos os dados são de um exemplo fictício.</p>
+      <div class="gallery">
+        <figure><button type="button" class="shot" data-full="img/identificacao.png"><img loading="lazy" src="img/identificacao.png" width="1440" height="860" alt="Tela de Identificação com o quadro 'O que fazer nesta etapa' e ícones de ajuda ao lado dos campos"></button><figcaption><b>Orientação em cada etapa</b> — passos simples, exemplo e ícones ⓘ que explicam cada campo.</figcaption></figure>
+        <figure><button type="button" class="shot" data-full="img/ficha-tecnica.png"><img loading="lazy" src="img/ficha-tecnica.png" width="1440" height="860" alt="Ficha técnica do brigadeiro com insumos, quantidades e custo"></button><figcaption><b>Ficha técnica</b> — tudo o que entra no produto, separado em blocos.</figcaption></figure>
+        <figure><button type="button" class="shot" data-full="img/precificacao.png"><img loading="lazy" src="img/precificacao.png" width="1440" height="860" alt="Tabela de precificação com custo, preço mínimo, preço sugerido e situação de cada produto"></button><figcaption><b>Precificação</b> — compare seu preço com o mínimo e o sugerido.</figcaption></figure>
+        <figure><button type="button" class="shot" data-full="img/indicadores.png"><img loading="lazy" src="img/indicadores.png" width="1440" height="860" alt="Cartões de indicadores: payback, VPL, TIR, ROI e ponto de equilíbrio"></button><figcaption><b>Indicadores</b> — verde é bom sinal, vermelho pede atenção.</figcaption></figure>
+        <figure><button type="button" class="shot" data-full="img/cenarios.png"><img loading="lazy" src="img/cenarios.png" width="1440" height="860" alt="Comparação dos cenários Conservador, Realista e Otimista com gráfico"></button><figcaption><b>Cenários</b> — e se vender menos que o esperado?</figcaption></figure>
+        <figure><button type="button" class="shot" data-full="img/inicio.png"><img loading="lazy" src="img/inicio.png" width="1440" height="860" alt="Tela inicial com lista de projetos e botões de backup"></button><figcaption><b>Seus projetos</b> — crie, duplique e faça backup com um clique.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== INSTALAR ===== -->
+  <section class="section install" id="instalar">
+    <div class="wrap install-grid">
+      <div>
+        <h2>Como instalar</h2>
+        <ol class="install-steps">
+          <li><b>Baixe o instalador</b> clicando no botão “Baixar”. O arquivo se chama <code>LucroLab_Setup_1.1.0.exe</code>.</li>
+          <li><b>Abra o arquivo baixado</b> (normalmente fica na pasta <i>Downloads</i>).</li>
+          <li>Se aparecer a tela azul <b>“O Windows protegeu o computador”</b>, clique em <b>Mais informações</b> e depois em <b>Executar assim mesmo</b>. <a href="#smartscreen">Por que isso aparece?</a></li>
+          <li>Clique em <b>Avançar</b> até o fim. <b>Não precisa de senha de administrador.</b></li>
+          <li>Pronto! Abra o LucroLab pelo atalho na Área de Trabalho ou no Menu Iniciar.</li>
+        </ol>
+        <a class="btn js-download" href="downloads/LucroLab_Setup_1.1.0.exe" download>Baixar o instalador (30 MB)</a>
+      </div>
+      <aside class="smartscreen" aria-label="Exemplo do aviso do Windows">
+        <div class="ss-window">
+          <div class="ss-title">O Windows protegeu o computador</div>
+          <p>O SmartScreen do Windows Defender impediu a inicialização de um aplicativo não reconhecido…</p>
+          <p class="ss-link">Mais informações <span class="arrow" aria-hidden="true">← 1º clique aqui</span></p>
+          <div class="ss-buttons"><span class="ss-btn ss-run">Executar assim mesmo <span class="arrow" aria-hidden="true">← 2º</span></span><span class="ss-btn">Não executar</span></div>
+        </div>
+        <p class="ss-note">Ilustração do aviso. A aparência pode variar conforme a versão do Windows.</p>
+      </aside>
+    </div>
+    <div class="wrap reqs">
+      <div><b>Sistema:</b> Windows 10 ou 11 (64 bits)</div>
+      <div><b>Espaço:</b> cerca de 90 MB</div>
+      <div><b>Internet:</b> só para baixar</div>
+      <div><b>Preço:</b> gratuito</div>
+    </div>
+  </section>
+
+  <!-- ===== DÚVIDAS ===== -->
+  <section class="section faq" id="duvidas">
+    <div class="wrap narrow">
+      <h2>Dúvidas frequentes</h2>
+
+      <details id="smartscreen">
+        <summary>Por que o Windows diz que o programa “não é reconhecido”?</summary>
+        <p>O Windows mostra esse aviso para programas que ainda não têm uma <b>assinatura digital</b> — um certificado pago, comum em softwares de grandes empresas. O LucroLab é gratuito e não tem esse certificado, por isso o aviso aparece. Basta clicar em <b>Mais informações → Executar assim mesmo</b>. Baixe sempre por este site.</p>
+      </details>
+
+      <details>
+        <summary>Onde ficam salvos os meus projetos? Posso perder os dados?</summary>
+        <p>Os projetos ficam no seu computador, na pasta <code>AppData\Roaming\LucroLab</code> do seu usuário. Eles <b>não são apagados</b> quando você fecha, atualiza ou desinstala o programa. A cada abertura, o LucroLab guarda uma cópia de segurança automática (as 10 mais recentes). Na tela inicial você ainda pode usar <b>Fazer backup</b> para salvar uma cópia em pendrive ou na nuvem.</p>
+      </details>
+
+      <details>
+        <summary>Meus dados são enviados para a internet?</summary>
+        <p>Não. O LucroLab funciona totalmente offline. Nada do que você digita sai do seu computador.</p>
+      </details>
+
+      <details>
+        <summary>Preciso entender de finanças para usar?</summary>
+        <p>Não. Cada tela tem um quadro “O que fazer nesta etapa” com passos curtos e exemplo, e os ícones ⓘ ao lado dos campos explicam o que preencher. Os indicadores vêm com uma explicação curta e cores (verde = bom sinal; vermelho = atenção).</p>
+      </details>
+
+      <details>
+        <summary>Sou MEI. Como coloco os impostos?</summary>
+        <p>Escolha o regime <b>MEI</b> na tela Identificação, deixe o imposto sobre vendas em 0% e lance o valor anual do DAS-MEI em <b>Custos fixos</b>. O próprio programa explica isso quando você escolhe MEI.</p>
+      </details>
+
+      <details>
+        <summary>Funciona no Mac, no Linux ou no celular?</summary>
+        <p>Por enquanto, apenas no Windows 10 e 11 (computador).</p>
+      </details>
+
+      <details>
+        <summary>Como passo meus projetos para outro computador?</summary>
+        <p>No computador antigo, use <b>Fazer backup</b> na tela inicial e copie o arquivo para um pendrive. No computador novo, instale o LucroLab e use <b>Restaurar backup</b>.</p>
+      </details>
+
+      <details>
+        <summary>Como desinstalar?</summary>
+        <p>Pelo Menu Iniciar → pasta LucroLab → <b>Desinstalar LucroLab</b>, ou em Configurações → Aplicativos. Seus projetos continuam guardados caso você reinstale.</p>
+      </details>
+
+      <details id="registro">
+        <summary>O LucroLab é um programa registrado?</summary>
+        <p>Sim. O LucroLab possui <b>Certificado de Registro de Programa de Computador</b> emitido pelo <b>INPI</b> (Instituto Nacional da Propriedade Industrial), conforme a Lei nº 9.609/1998.</p>
+        <p><b>Título:</b> LucroLab: Sistema de Apoio à Decisão para Cálculo de Custos<br>
+           <b>Processo nº:</b> BR512026002783-7<br>
+           <b>Titular:</b> Cristiane Ferreira de Souza Araújo</p>
+        <p>O download e o uso são gratuitos. Copiar, modificar, redistribuir ou vender o programa sem autorização da titular não é permitido.</p>
+      </details>
+
+      <details>
+        <summary>Como conferir se o arquivo baixado é original?</summary>
+        <p>O código SHA-256 do instalador versão 1.1.0 é:<br><code class="hash">a4c8673bfbcefe0aca42c96c0b4ea9f0ccc484f85cd2bc472bc0ecb36ec0b347</code><br>No Windows, abra o PowerShell na pasta Downloads e digite <code>Get-FileHash LucroLab_Setup_1.1.0.exe</code>. Os códigos devem ser iguais.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- ===== CTA FINAL ===== -->
+  <section class="final-cta">
+    <div class="wrap">
+      <h2>Pronto para descobrir se o seu negócio dá lucro?</h2>
+      <a class="btn btn-big btn-light js-download" href="downloads/LucroLab_Setup_1.1.0.exe" download>Baixar o LucroLab grátis</a>
+      <p>Versão 1.1 · Windows 10 e 11</p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div class="brand brand-footer"><img src="img/lucrolab.png" alt="" width="26" height="26"><span>LucroLab</span></div>
+    <p>Ferramenta educacional de apoio à decisão. Os resultados dependem dos dados informados — para decisões importantes, consulte também um contador.</p>
+    <p>© 2026 Cristiane Ferreira de Souza Araújo. Todos os direitos reservados.</p>
+    <p>Programa de computador registrado no INPI — Processo nº BR512026002783-7.</p>
+  </div>
+</footer>
+
+<dialog id="lightbox" aria-label="Imagem ampliada">
+  <button type="button" class="lb-close" aria-label="Fechar">×</button>
+  <img src="" alt="">
+</dialog>
+
+<script>
+  // ampliar capturas de tela
+  const lb = document.getElementById('lightbox');
+  const lbImg = lb.querySelector('img');
+  document.querySelectorAll('.shot').forEach(btn => {
+    btn.addEventListener('click', () => {
+      lbImg.src = btn.dataset.full;
+      lbImg.alt = btn.querySelector('img').alt;
+      lb.showModal();
+    });
+  });
+  lb.addEventListener('click', e => { if (e.target === lb || e.target.classList.contains('lb-close')) lb.close(); });
+</script>
+</body>
+</html>
