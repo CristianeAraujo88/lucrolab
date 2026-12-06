@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Baixando o LucroLab…</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="img/lucrolab.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="js/analytics.js"></script>
+  <style>
+    .dl { padding: 56px 0 72px; background: linear-gradient(180deg, #f3f7ff 0, #fff 100%); min-height: calc(100vh - 64px); }
+    .dl-card { background: #fff; border: 1px solid var(--line); border-radius: 18px; box-shadow: var(--shadow); padding: 36px; }
+    .dl-head { display: flex; align-items: center; gap: 18px; margin-bottom: 8px; }
+    .spinner { width: 34px; height: 34px; border-radius: 50%; border: 4px solid #c7d7fe; border-top-color: var(--blue); animation: spin 1s linear infinite; flex: none; }
+    .done .spinner { animation: none; border-color: var(--green); background: var(--green); position: relative; }
+    .done .spinner::after { content: "✓"; color: #fff; font-weight: 800; position: absolute; inset: 0; display: grid; place-items: center; font-size: 18px; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .dl h1 { font-size: clamp(1.5rem, 3vw, 2rem); margin: 0; }
+    .dl .muted { color: var(--muted); margin: 0 0 24px; }
+    .dl h2 { text-align: left; font-size: 1.25rem; margin: 32px 0 12px; }
+    .dl-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 32px; align-items: start; }
+    @media (max-width: 860px) { .dl-grid { grid-template-columns: 1fr; } .dl-card { padding: 24px; } }
+    @media (prefers-reduced-motion: reduce) { .spinner { animation: none; } }
+  </style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="index.html" aria-label="LucroLab — voltar ao início">
+      <img src="img/lucrolab.png" alt="" width="34" height="34">
+      <span>LucroLab</span>
+    </a>
+    <nav class="nav" aria-label="Seções"><a href="index.html">← Voltar ao site</a></nav>
+  </div>
+</header>
+
+<main class="dl">
+  <div class="wrap narrow">
+    <div class="dl-card" id="status">
+      <div class="dl-head">
+        <div class="spinner" aria-hidden="true"></div>
+        <h1 id="title">Seu download está começando…</h1>
+      </div>
+      <p class="muted">LucroLab 1.1 para Windows · 30 MB. Se nada acontecer em alguns segundos,
+        <a id="manual" href="#">clique aqui para baixar</a>.</p>
+
+      <div class="dl-grid">
+        <div>
+          <h2>Depois de baixar</h2>
+          <ol class="install-steps">
+            <li><b>Abra o arquivo</b> <code>LucroLab_Setup_1.1.0.exe</code> (na barra de downloads do navegador ou na pasta <i>Downloads</i>).</li>
+            <li>Se aparecer <b>“O Windows protegeu o computador”</b>, clique em <b>Mais informações</b> e depois em <b>Executar assim mesmo</b>.</li>
+            <li>Clique em <b>Avançar</b> até o fim. Não precisa de senha de administrador.</li>
+            <li>Abra o LucroLab pelo atalho na Área de Trabalho e clique em <b>＋ Novo projeto</b>.</li>
+          </ol>
+          <p class="muted" style="margin-top:8px">Alguns navegadores perguntam se você quer manter o arquivo — escolha <b>Manter</b>. O aviso aparece porque o programa é gratuito e não tem assinatura digital paga.</p>
+        </div>
+        <aside class="smartscreen" aria-label="Exemplo do aviso do Windows">
+          <div class="ss-window">
+            <div class="ss-title">O Windows protegeu o computador</div>
+            <p>O SmartScreen do Windows Defender impediu a inicialização de um aplicativo não reconhecido…</p>
+            <p class="ss-link">Mais informações <span class="arrow" aria-hidden="true">← 1º clique aqui</span></p>
+            <div class="ss-buttons"><span class="ss-btn ss-run">Executar assim mesmo <span class="arrow" aria-hidden="true">← 2º</span></span><span class="ss-btn">Não executar</span></div>
+          </div>
+          <p class="ss-note">Ilustração do aviso. A aparência pode variar conforme a versão do Windows.</p>
+        </aside>
+      </div>
+
+      <p style="margin-top:28px"><a href="index.html#duvidas">Dúvidas frequentes</a> · <a href="index.html">Voltar ao site</a></p>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <p>© 2026 Cristiane Ferreira de Souza Araújo e Paulo Vanderlei Cassanego Júnior. Todos os direitos reservados.</p>
+    <p>Programa de computador registrado no INPI — Processo nº BR512026002783-7.</p>
+  </div>
+</footer>
+
+<script>
+  // >>> Para trocar o arquivo ou o link de download, altere só esta linha:
+  var ARQUIVO = "downloads/LucroLab_Setup_1.1.0.exe";
+
+  var manual = document.getElementById("manual");
+  manual.href = ARQUIVO;
+  manual.setAttribute("download", "");
+  // pequena espera para a visita ser registrada antes de o download começar
+  setTimeout(function () {
+    window.location.href = ARQUIVO;
+    setTimeout(function () {
+      document.getElementById("status").classList.add("done");
+      document.getElementById("title").textContent = "Download iniciado!";
+    }, 1500);
+  }, 1200);
+</script>
+</body>
+</html>

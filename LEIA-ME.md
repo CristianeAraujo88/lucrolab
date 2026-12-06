@@ -5,6 +5,8 @@ Página única, sem servidor e sem dependências externas:
 ```
 site/
 ├── index.html        ← a página
+├── baixar.html       ← página de download (conta downloads)
+├── js/analytics.js   ← estatísticas da Vercel
 ├── styles.css        ← o visual
 ├── img/              ← capturas de tela (exemplo fictício "Doceria da Ana") e ícone
 └── downloads/
@@ -28,12 +30,19 @@ Para ver no computador: dê dois cliques em `index.html`.
 
 ## Trocar o link de download
 
-No `index.html`, todos os botões de download têm `class="js-download"` (são 4).
-Troque o `href="downloads/LucroLab_Setup_1.1.0.exe"` pelo novo endereço em todos eles.
+Os botões "Baixar" levam para `baixar.html`, que inicia o download e mostra o passo a passo de instalação.
+Para trocar o arquivo ou o endereço, altere **só a variável `ARQUIVO`** no final de `baixar.html`.
+
+## Estatísticas (Vercel Web Analytics)
+
+`js/analytics.js` carrega a medição da Vercel (sem cookies) apenas no endereço da Vercel.
+No painel da Vercel → projeto → **Analytics**:
+- visitas à página `/` = visitas ao site;
+- visitas à página `/baixar.html` = downloads iniciados.
 
 ## Nova versão do programa
 
 1. Gere o novo instalador (veja o README do programa).
-2. Coloque o arquivo em `downloads/` (ou no Release) e atualize os links.
+2. Coloque o arquivo em `downloads/` (ou no Release) e atualize `ARQUIVO` em `baixar.html`.
 3. Atualize no `index.html`: o número da versão (procure por "1.1"), o tamanho ("30 MB")
    e o código SHA-256 (no PowerShell: `Get-FileHash arquivo.exe`).
